@@ -1,0 +1,50 @@
+.filterContainer {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 0 auto 60px;
+    padding: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border-radius: 100px;
+    width: fit-content;
+}
+
+.filterButton {
+    padding: 10px 24px;
+    border-radius: 100px;
+    border: none;
+    background: transparent;
+    color: var(--accents-5);
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.filterButton:hover {
+    color: var(--foreground);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.filterButton.active {
+    color: #000;
+    background: var(--foreground);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+    .filterContainer {
+        width: 100%;
+        overflow-x: auto;
+        justify-content: flex-start;
+        border-radius: 16px;
+        padding: 12px;
+    }
+
+    .filterButton {
+        padding: 8px 16px;
+        white-space: nowrap;
+    }
+}

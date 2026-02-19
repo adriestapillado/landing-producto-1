@@ -1,0 +1,28 @@
+# Tu Oficina Ideal 2026
+
+Sitio web especializado en ergonomía y equipamiento para oficinas en casa de alto rendimiento.
+
+## Secciones Principales
+
+- **Inicio**: https://tu-oficina-ideal.com
+  - Resumen de productos destacados y categorías.
+- **Productos**: https://tu-oficina-ideal.com/products
+  - Catálogo completo de sillas ergonómicas, escritorios elevables y accesorios.
+- **Blog**: https://tu-oficina-ideal.com/blog
+  - Artículos y guías sobre ergonomía, productividad y salud laboral.
+
+## Productos Destacados
+
+1. **Silla ErgoPro 2026** - La mejor silla ergonómica del año con soporte lumbar adaptativo.
+2. **Escritorio Elevable SmartDesk** - Escritorio de pie con control de altura y memoria.
+3. **Brazo de Monitor Dual** - Soporte para dos monitores con ajuste completo.
+
+## Guías Recomendadas
+
+- **Guía de Ergonomía**: https://tu-oficina-ideal.com/guides/ergonomics
+  - Cómo configurar tu espacio de trabajo para evitar dolores y lesiones.
+- **Mejores Sillas 2026**: https://tu-oficina-ideal.com/blog/mejores-sillas-2026
+
+## Contacto
+
+Para consultas sobre productos o colaboraciones, visita nuestra página de contacto o escríbenos a contacto@tu-oficina-ideal.com.

@@ -1,0 +1,59 @@
+.footer {
+    margin-top: 4rem;
+    padding: 4rem 0 2rem;
+    border-top: 1px solid var(--card-border);
+    background: rgba(10, 10, 15, 0.5);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.brand h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.column h4 {
+    font-size: 1rem;
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.column ul {
+    list-style: none;
+}
+
+.column li {
+    margin-bottom: 0.75rem;
+}
+
+.column a {
+    color: rgba(237, 237, 237, 0.7);
+    transition: color 0.2s;
+}
+
+.column a:hover {
+    color: white;
+}
+
+.bottom {
+    border-top: 1px solid var(--card-border);
+    padding-top: 2rem;
+    text-align: center;
+    color: rgba(237, 237, 237, 0.5);
+    font-size: 0.9rem;
+}
+
+.disclaimer {
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}

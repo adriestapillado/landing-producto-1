@@ -1,0 +1,91 @@
+.wrapper {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 0;
+}
+
+.content {
+    max-width: 600px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.badge {
+    background: var(--accents-1);
+    border: 1px solid var(--accents-2);
+    color: var(--accents-5);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.title {
+    font-size: 3rem;
+    letter-spacing: -0.04em;
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+}
+
+.description {
+    font-size: 1.1rem;
+    color: var(--accents-5);
+    line-height: 1.6;
+    margin-bottom: 3rem;
+}
+
+.form {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    max-width: 450px;
+}
+
+.input {
+    flex-grow: 1;
+    padding: 0 16px;
+    height: 48px;
+    border-radius: var(--radius);
+    border: 1px solid var(--accents-2);
+    background: var(--background);
+    font-size: 1rem;
+    font-family: var(--font-sans);
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.input:focus {
+    border-color: var(--foreground);
+    box-shadow: 0 0 0 2px var(--accents-2);
+}
+
+.disclaimer {
+    margin-top: 1.5rem;
+    font-size: 0.85rem;
+    color: var(--accents-4);
+}
+
+.backLink {
+    font-size: 0.9rem;
+    color: var(--accents-5);
+    transition: color 0.15s ease;
+}
+
+.backLink:hover {
+    color: var(--foreground);
+}
+
+@media (max-width: 600px) {
+    .form {
+        flex-direction: column;
+    }
+
+    .title {
+        font-size: 2.5rem;
+    }
+}
